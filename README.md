@@ -123,7 +123,7 @@ A new trigger replaces the pending request.
 
 ### Generate
 
-Return one fenced block. Replace only `skills?` in place with
+Return one fenced block with the language tag `text`. Replace only `skills?` in place with
 the selected references. Preserve every following character,
 including whitespace. Remove Markdown line-break backslashes
 only when clearly used for paragraph spacing; preserve all
