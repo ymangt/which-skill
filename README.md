@@ -125,8 +125,11 @@ A new trigger replaces the pending request.
 
 Return one fenced block. Replace only `skills?` in place with
 the selected references. Preserve every following character,
-including whitespace. Add a newline only for a separately
-supplied prompt. Use longer fences around nested code.
+including whitespace. Remove Markdown line-break backslashes
+only when clearly used for paragraph spacing; preserve all
+intentional or ambiguous backslashes. Add a newline only for
+a separately supplied prompt. Use longer fences around nested
+code.
 
 Use the current agent's supported invocation syntax and exact
 skill names. Fall back to explicit natural-language instructions
