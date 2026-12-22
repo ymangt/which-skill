@@ -132,8 +132,9 @@ a separately supplied prompt. Use longer fences around nested
 code.
 
 Use the current agent's supported invocation syntax and exact
-skill names. Fall back to explicit natural-language instructions
-when necessary.
+skill names. Write skill references as plain text without
+Markdown links or filesystem paths. Fall back to explicit
+natural-language instructions when necessary.
 
 Never execute the result. Exit after generation or cancellation.
 ```
